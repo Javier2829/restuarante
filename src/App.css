@@ -1,0 +1,30 @@
+.carousel-inner {
+    height: 500px;
+
+}
+
+.carousel-item img {
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+
+}
+
+.card-text {
+    max-height: 100px;
+    overflow-y: auto;
+}
+
+.card {
+    height: 350px;
+}
+
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.col-4 img {
+    max-height: 400px;
+}
